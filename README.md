@@ -21,8 +21,8 @@
 - Auto-play "Take the Tour" experience
 - Elegant animated captions
 - Fully responsive design
-- SEO-optimized
 - Performance-focused architecture
+- SEO-optimized
 - Easy content customization
 
 ---
